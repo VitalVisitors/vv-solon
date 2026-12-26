@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-26",
+ "clip_sec": 3.0,
+ "style": 8,
+ "order": [
+  "White-breasted Nuthatch",
+  "White-breasted Nuthatch",
+  "White-breasted Nuthatch",
+  "American Crow",
+  "Carolina Chickadee",
+  "White-throated Sparrow",
+  "Black-capped Chickadee"
+ ],
+ "clips": [
+  "2026/12/sitta_carolinensis_100p_20261226T072235Z.m4a",
+  "2026/12/sitta_carolinensis_99p_20261226T072356Z.m4a",
+  "2026/12/sitta_carolinensis_97p_20261226T073032Z.m4a",
+  "2026/12/corvus_brachyrhynchos_71p_20261226T092702Z.m4a",
+  "2026/12/poecile_carolinensis_81p_20261226T082709Z.m4a",
+  "2026/12/zonotrichia_albicollis_95p_20261226T084559Z.m4a",
+  "2026/12/poecile_atricapillus_92p_20261226T090730Z.m4a"
+ ]
+}
