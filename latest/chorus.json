@@ -1,0 +1,23 @@
+{
+ "date": "2027-01-02",
+ "clip_sec": 3.0,
+ "style": 8,
+ "order": [
+  "House Finch",
+  "Carolina Wren",
+  "Tufted Titmouse",
+  "Tufted Titmouse",
+  "White-breasted Nuthatch",
+  "House Finch",
+  "House Finch"
+ ],
+ "clips": [
+  "2027/01/haemorhous_mexicanus_90p_20270102T080212Z.m4a",
+  "2027/01/thryothorus_ludovicianus_90p_20270102T080246Z.m4a",
+  "2027/01/baeolophus_bicolor_90p_20270102T082536Z.m4a",
+  "2027/01/baeolophus_bicolor_85p_20270102T082707Z.m4a",
+  "2027/01/sitta_carolinensis_100p_20270102T084201Z.m4a",
+  "2027/01/haemorhous_mexicanus_78p_20270102T085530Z.m4a",
+  "2027/01/haemorhous_mexicanus_80p_20270102T090345Z.m4a"
+ ]
+}

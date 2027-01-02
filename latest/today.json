@@ -1,0 +1,1156 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T09:07:02",
+ "species": [
+  {
+   "name": "Common Redpoll",
+   "sci": "Acanthis flammea",
+   "count": 14,
+   "first": "07:30",
+   "times": [
+    "07:30",
+    "07:31",
+    "07:32",
+    "07:38",
+    "07:50",
+    "07:59",
+    "08:03",
+    "08:10",
+    "08:29",
+    "08:44",
+    "08:48"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ],
+    [
+     11,
+     14
+    ]
+   ],
+   "slug": "common-redpoll",
+   "art": "birds/common-redpoll.webp"
+  },
+  {
+   "name": "White-breasted Nuthatch",
+   "sci": "Sitta carolinensis",
+   "count": 12,
+   "first": "07:33",
+   "times": [
+    "07:33",
+    "07:34",
+    "07:35",
+    "07:39",
+    "07:43",
+    "08:41",
+    "08:42"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ]
+   ],
+   "slug": "white-breasted-nuthatch",
+   "art": "birds/white-breasted-nuthatch.webp"
+  },
+  {
+   "name": "Tufted Titmouse",
+   "sci": "Baeolophus bicolor",
+   "count": 6,
+   "first": "07:43",
+   "times": [
+    "07:43",
+    "07:44",
+    "07:45",
+    "08:25",
+    "08:26",
+    "08:27"
+   ],
+   "best": [
+    [
+     8,
+     11
+    ]
+   ],
+   "slug": "tufted-titmouse",
+   "art": "birds/tufted-titmouse.webp"
+  },
+  {
+   "name": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "count": 5,
+   "first": "07:47",
+   "times": [
+    "07:47",
+    "07:48",
+    "08:15",
+    "08:16",
+    "08:42"
+   ],
+   "best": [
+    [
+     9,
+     12
+    ],
+    [
+     14,
+     17
+    ]
+   ],
+   "slug": "red-bellied-woodpecker",
+   "art": "birds/red-bellied-woodpecker.webp"
+  },
+  {
+   "name": "Red-headed Woodpecker",
+   "sci": "Melanerpes erythrocephalus",
+   "count": 4,
+   "first": "07:40",
+   "times": [
+    "07:40",
+    "07:42",
+    "08:14"
+   ],
+   "best": [
+    [
+     16,
+     17
+    ]
+   ],
+   "slug": "red-headed-woodpecker",
+   "art": "birds/red-headed-woodpecker.webp"
+  },
+  {
+   "name": "House Finch",
+   "sci": "Haemorhous mexicanus",
+   "count": 4,
+   "first": "08:00",
+   "times": [
+    "08:00",
+    "08:02",
+    "08:55",
+    "09:03"
+   ],
+   "best": [
+    [
+     9,
+     12
+    ]
+   ],
+   "slug": "house-finch",
+   "art": "birds/house-finch.webp"
+  },
+  {
+   "name": "White-throated Sparrow",
+   "sci": "Zonotrichia albicollis",
+   "count": 3,
+   "first": "07:11",
+   "times": [
+    "07:11",
+    "07:12",
+    "07:14"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ]
+   ],
+   "slug": "white-throated-sparrow",
+   "art": "birds/white-throated-sparrow.webp"
+  },
+  {
+   "name": "Pileated Woodpecker",
+   "sci": "Dryocopus pileatus",
+   "count": 3,
+   "first": "08:31",
+   "times": [
+    "08:31",
+    "08:38",
+    "08:43"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ]
+   ],
+   "slug": "pileated-woodpecker",
+   "art": "birds/pileated-woodpecker.webp"
+  },
+  {
+   "name": "Northern Cardinal",
+   "sci": "Cardinalis cardinalis",
+   "count": 2,
+   "first": "08:01",
+   "times": [
+    "08:01",
+    "08:45"
+   ],
+   "best": [
+    [
+     16,
+     17
+    ]
+   ],
+   "slug": "northern-cardinal",
+   "art": "birds/northern-cardinal.webp"
+  },
+  {
+   "name": "Hairy Woodpecker",
+   "sci": "Leuconotopicus villosus",
+   "count": 2,
+   "first": "08:13",
+   "times": [
+    "08:13",
+    "09:00"
+   ],
+   "best": [
+    [
+     7,
+     10
+    ],
+    [
+     13,
+     16
+    ]
+   ],
+   "slug": "hairy-woodpecker",
+   "art": "birds/hairy-woodpecker.webp"
+  },
+  {
+   "name": "American Goldfinch",
+   "sci": "Spinus tristis",
+   "count": 2,
+   "first": "07:32",
+   "times": [
+    "07:32",
+    "08:21"
+   ],
+   "best": [
+    [
+     7,
+     10
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "slug": "american-goldfinch",
+   "art": "birds/american-goldfinch.webp"
+  },
+  {
+   "name": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "count": 1,
+   "first": "08:19",
+   "times": [
+    "08:19"
+   ],
+   "best": [
+    [
+     8,
+     11
+    ],
+    [
+     13,
+     16
+    ]
+   ],
+   "slug": "downy-woodpecker",
+   "art": "birds/downy-woodpecker.webp"
+  },
+  {
+   "name": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "count": 1,
+   "first": "08:02",
+   "times": [
+    "08:02"
+   ],
+   "best": [
+    [
+     13,
+     14
+    ]
+   ],
+   "slug": "carolina-wren",
+   "art": "birds/carolina-wren.webp"
+  },
+  {
+   "name": "Barred Owl",
+   "sci": "Strix varia",
+   "count": 1,
+   "first": "01:14",
+   "times": [
+    "01:14"
+   ],
+   "best": [
+    [
+     0,
+     3
+    ]
+   ],
+   "slug": "barred-owl",
+   "art": "birds/barred-owl.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  29,
+  28,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "outside": {
+  "since": "2026-12-30",
+  "hours": {
+   "10": [
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 3,
+     "count": 15,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 3,
+     "count": 15,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 2,
+     "count": 17,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 2,
+     "count": 12,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 2,
+     "count": 8,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 2,
+     "count": 7,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 2,
+     "count": 2,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 3,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Blue Jay",
+     "slug": "blue-jay",
+     "days": 1,
+     "count": 1,
+     "art": "birds/blue-jay.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 1,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-breasted-nuthatch.webp"
+    }
+   ],
+   "12": [
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 3,
+     "count": 10,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 3,
+     "count": 5,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 2,
+     "count": 5,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 2,
+     "count": 4,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 3,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 2,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Blue Jay",
+     "slug": "blue-jay",
+     "days": 1,
+     "count": 2,
+     "art": "birds/blue-jay.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 1,
+     "count": 2,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 1,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "7": [
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 4,
+     "count": 38,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 4,
+     "count": 20,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 4,
+     "count": 12,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 4,
+     "count": 9,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 3,
+     "count": 12,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 2,
+     "count": 11,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 2,
+     "count": 3,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "American Goldfinch",
+     "slug": "american-goldfinch",
+     "days": 2,
+     "count": 2,
+     "art": "birds/american-goldfinch.webp"
+    },
+    {
+     "name": "American Tree Sparrow",
+     "slug": "american-tree-sparrow",
+     "days": 1,
+     "count": 2
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 1,
+     "count": 2,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 2,
+     "art": "birds/northern-cardinal.webp"
+    }
+   ],
+   "8": [
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 4,
+     "count": 20,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 4,
+     "count": 18,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 4,
+     "count": 14,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 3,
+     "count": 13,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 3,
+     "count": 10,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 3,
+     "count": 8,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 3,
+     "count": 7,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 3,
+     "count": 4,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 2,
+     "count": 10,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 2,
+     "count": 4,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 2,
+     "count": 4,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "American Goldfinch",
+     "slug": "american-goldfinch",
+     "days": 2,
+     "count": 2,
+     "art": "birds/american-goldfinch.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 2,
+     "count": 2,
+     "art": "birds/dark-eyed-junco.webp"
+    },
+    {
+     "name": "Pileated Woodpecker",
+     "slug": "pileated-woodpecker",
+     "days": 1,
+     "count": 3,
+     "art": "birds/pileated-woodpecker.webp"
+    },
+    {
+     "name": "American Tree Sparrow",
+     "slug": "american-tree-sparrow",
+     "days": 1,
+     "count": 2
+    }
+   ],
+   "0": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 1,
+     "count": 3,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "1": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 2,
+     "count": 2,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "4": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 1,
+     "count": 1,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "5": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 1,
+     "count": 1,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "9": [
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 4,
+     "count": 19,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 3,
+     "count": 9,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 3,
+     "count": 9,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 3,
+     "count": 8,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 3,
+     "count": 8,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 2,
+     "count": 7,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 2,
+     "count": 5,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 2,
+     "count": 4,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 2,
+     "count": 3,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Blue Jay",
+     "slug": "blue-jay",
+     "days": 1,
+     "count": 4,
+     "art": "birds/blue-jay.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 3,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    }
+   ],
+   "11": [
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 3,
+     "count": 12,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 3,
+     "count": 8,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 3,
+     "count": 7,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 3,
+     "count": 6,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 2,
+     "count": 5,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 2,
+     "count": 4,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 6,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "Blue Jay",
+     "slug": "blue-jay",
+     "days": 1,
+     "count": 5,
+     "art": "birds/blue-jay.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 2,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "13": [
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 3,
+     "count": 18,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 2,
+     "count": 10,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 2,
+     "count": 4,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 2,
+     "count": 3,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 2,
+     "count": 3,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 1,
+     "count": 5,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 1,
+     "count": 3,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 2,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "14": [
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 3,
+     "count": 10,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 2,
+     "count": 6,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 2,
+     "count": 5,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 1,
+     "count": 3,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 1,
+     "count": 2,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 1,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 1,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "15": [
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 3,
+     "count": 9,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 3,
+     "count": 8,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Black-capped Chickadee",
+     "slug": "black-capped-chickadee",
+     "days": 3,
+     "count": 4,
+     "art": "birds/black-capped-chickadee.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 2,
+     "count": 2,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 1,
+     "count": 2,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "House Finch",
+     "slug": "house-finch",
+     "days": 1,
+     "count": 2,
+     "art": "birds/house-finch.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 2,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Common Redpoll",
+     "slug": "common-redpoll",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-redpoll.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-breasted-nuthatch.webp"
+    }
+   ],
+   "16": [
+    {
+     "name": "Red-headed Woodpecker",
+     "slug": "red-headed-woodpecker",
+     "days": 3,
+     "count": 54,
+     "art": "birds/red-headed-woodpecker.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 2,
+     "count": 8,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 2,
+     "count": 5,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Hairy Woodpecker",
+     "slug": "hairy-woodpecker",
+     "days": 2,
+     "count": 3,
+     "art": "birds/hairy-woodpecker.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 2,
+     "count": 3,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 3,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 2,
+     "art": "birds/northern-cardinal.webp"
+    }
+   ]
+  }
+ }
+}

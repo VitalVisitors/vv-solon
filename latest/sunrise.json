@@ -1,0 +1,30 @@
+{
+ "date": "2027-01-02",
+ "sunrise": "07:33",
+ "frames": 20,
+ "times": [
+  "06:55",
+  "07:05",
+  "07:15",
+  "07:20",
+  "07:25",
+  "07:30",
+  "07:35",
+  "07:40",
+  "07:45",
+  "07:55",
+  "08:01",
+  "08:05",
+  "08:15",
+  "08:20",
+  "08:25",
+  "08:30",
+  "08:35",
+  "08:40",
+  "08:45",
+  "08:50"
+ ],
+ "place": "Mount Vernon, Iowa",
+ "source": "Mount Vernon, Iowa (KCRG-TV9 webcam, via the Iowa Environmental Mesonet at Iowa State University)",
+ "credit": "KCRG-TV9 and Iowa Environmental Mesonet, Iowa State University"
+}
